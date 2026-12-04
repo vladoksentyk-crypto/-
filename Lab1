@@ -5,9 +5,9 @@ b = 2.5 # тип данних float
 c = "Python" # тип данних string
 d = True # тип данних bool
 e = [1, 2, 3] # тип данних list
-f = (4, 5, 6) тип данних tuple
-g = {"name": "Vlad", "age": 16} тип данних dict
-h = {1, 2, 3} тип данних set
+f = (4, 5, 6) # тип данних tuple
+g = {"name": "Vlad", "age": 16} # тип данних dict
+h = {1, 2, 3} # тип данних set
 
 print(a, type(a))
 print(b, type(b))
